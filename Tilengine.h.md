@@ -4,7 +4,7 @@ Tilengine handles all of the tile-based collisions and it draws the map on the s
 
 **A constructor and deconstructor: (the tilengine allocates memory for the map)**
 * tilengine(dataType getEngineWidth, dataType getEngineHeight, dataType getTileWidth, dataType getTileHeight);
-*~tilengine();
+* ~tilengine();
 
 **Map loader:**
 * void loadMap(mapDataType * getMap);
