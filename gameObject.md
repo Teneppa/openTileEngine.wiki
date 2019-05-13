@@ -5,4 +5,4 @@ Gameobject stores these values for the objects:
 * **x** and **y** (position)
 * **width** and **height** (size of the object [usually objects' bitmap size])
 * ***bitmap** (pointer to the bitmap)
-* bool collidesWithGameobject(gameObject * obj) [AABB collision detection between objects]
+* bool **collidesWithGameobject(gameObject * obj)** (AABB collision detection between objects>)
